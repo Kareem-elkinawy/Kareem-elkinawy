@@ -73,6 +73,8 @@ I'm a Computer Science and Engineering senior at GUC, focused on AI and DevOps. 
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=Kareem-elkinawy&theme=github_dark&hide_rank=true&hide=stars,issues&show_icons=true&include_all_commits=true">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Kareem-elkinawy&theme=github_dark&layout=compact">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Kareem-elkinawy&theme=github_dark&hide_rank=true&hide=stars,issues&show_icons=true&include_all_commits=true&line_height=30">
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Kareem-elkinawy&theme=github_dark&layout=compact">
+  <br>
+  <img height="165" src="https://streak-stats.demolab.com/?user=Kareem-elkinawy&theme=github_dark&background=0D1117&border=E4E2E2&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C3D1D9&sideNums=C3D1D9&currStreakNum=C3D1D9&dates=8B949E&stroke=30363D">
 </p>
